@@ -1,5 +1,8 @@
 Welcome to the KeleGEM wiki!
 
 
-
-/Users/StochasticHome/Desktop/Screen Shot 2018-02-03 at 12.35.40 AM.png
+$ irb
+>> require './lib/kele'
+=> true
+>> kele_client = Kele.new("Hannah.McExample@gmail.com", "abc123")
+>> kele_client.create_submission(checkpoint_id, assignment_branch, assignment_commit_link, comment)
